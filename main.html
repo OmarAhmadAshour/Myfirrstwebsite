@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Main Page</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="cart-icon" onclick="goToCart()">🛒 <span id="cart-count">0</span></div>
+
+<h1>Main Page</h1>
+
+<div class="phones-container">
+
+<div class="phone-card">
+    <img src="s 25 ultra.jpg" alt="Samsung S25 Ultra">
+    <h3>Samsung S25 Ultra</h3>
+    <button onclick="viewFeatures('s25')">Features</button>
+    <button onclick="addToCart('Samsung S25 Ultra',700)">Buy</button>
+    
+</div>
+
+<div class="phone-card">
+    <img src="s 24 ultra.jpg" alt="Samsung S24 Ultra">
+    <h3>Samsung S24 Ultra</h3>
+    <button onclick="viewFeatures('s24')">Features</button>
+    <button onclick="addToCart('Samsung S24 Ultra',600)">Buy</button>
+</div>
+
+<div class="phone-card">
+    <img src="iphone 17 pro max.jpg" alt="iphone 17 pro max">
+    <h3>iPhone 17 Pro Max</h3>
+    <button onclick="viewFeatures('iphone17')">Features</button>
+    <button onclick="addToCart('iPhone 17 Pro Max',1199)">Buy</button>
+</div>
+
+<div class="phone-card">
+    <img src="z fold 7.jpg" alt="z fold 7">
+    <h3>Z Fold 7</h3>
+    <button onclick="viewFeatures('zfold7')">Features</button>
+    <button onclick="addToCart('Z Fold 7',1500)">Buy</button>
+</div>
+
+<div class="phone-card">
+    <img src="z fold 6.jpg" alt="z fold 6">
+    <h3>Z Fold 6</h3>
+    <button onclick="viewFeatures('zfold6')">Features</button>
+    <button onclick="addToCart('Z Fold 6',1100)">Buy</button>
+</div>
+
+</div>
+
+<button onclick="location.href='compare.html'">Compare Phones</button>
+
+<script src="js/script.js"></script>
+    <script src="js/script.js"></script>
+
+   
+    </script>
+
+
+
+
+
+
+    <script>
+document.addEventListener('contextmenu', function(e) {
+    e.preventDefault();
+});
+
+document.addEventListener('keydown', function(e) {
+    if (e.key === 'F12') e.preventDefault();
+    if (e.ctrlKey && e.shiftKey && e.key === 'I') e.preventDefault();
+    if (e.ctrlKey && e.key === 'U') e.preventDefault();
+});
+</script>
+
+</body>
+</html>

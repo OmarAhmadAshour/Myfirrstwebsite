@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Best Phones</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="centered">
+    <h1>Welcome to Best Phones</h1>
+    <button onclick="location.href='main.html'">Enter</button>
+</div>
+
+
+<script>
+document.addEventListener('contextmenu', function(e) {
+    e.preventDefault();
+});
+
+document.addEventListener('keydown', function(e) {
+    if (e.key === 'F12') e.preventDefault();
+    if (e.ctrlKey && e.shiftKey && e.key === 'I') e.preventDefault();
+    if (e.ctrlKey && e.key === 'U') e.preventDefault();
+});
+</script>
+
+</body>
+</html>
